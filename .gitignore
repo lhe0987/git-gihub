@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+# 数据集（体积过大，不上传）
+data/
+*.rar
+
+# 模型权重（体积较大，建议通过其他方式分享）
+resuls/weigth/*.pth
+
+# 训练日志图片（可选保留）
+# resuls/logs/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
